@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Emission Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Emission Calculator</h2>
+
+    <!-- Vehicle Type -->
+    <div class="section">
+      <label for="vehicle">Select Vehicle:</label>
+      <select id="vehicle" onchange="showOptions()">
+        <option value="">-- Select --</option>
+        <option value="car">Car</option>
+        <option value="bike">Bike</option>
+        <option value="train">Train</option>
+        <option value="bus">Bus</option>
+        <option value="metro">Metro</option>
+        <option value="aeroplane">Flight</option>
+        <option value="walk">Walk</option>
+      </select>
+    </div>
+
+    <!-- Dynamic Options -->
+    <div id="extra-options" class="section"></div>
+
+    <!-- Distance -->
+    <div class="section">
+      <label for="distance">Enter Distance (km):</label>
+      <input type="number" id="distance" placeholder="Enter distance in km">
+    </div>
+
+    <!-- Calendar -->
+    <div class="section">
+      <label for="days">Working Days:</label>
+      <input type="number" id="days" placeholder="e.g. 22 days/month">
+    </div>
+
+    <!-- Calculate Button -->
+    <button class="btn" onclick="calculateEmission()">Calculate</button>
+
+    <!-- Result -->
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
